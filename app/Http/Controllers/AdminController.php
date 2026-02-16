@@ -16,7 +16,7 @@ use Illuminate\Support\Facades\Hash;
 
 class AdminController extends Controller
 {
-    public function index(){
+    public function index(){//harry controller
 		$products = Products::all();
 		$orders = Orders::all();
 		$customers = Customer::all();
